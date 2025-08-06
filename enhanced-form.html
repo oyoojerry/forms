@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HTML5 page with advanced elements and a complete form"
+    />
+    <meta
+      name="keywords"
+      content="HTML5, form, media, table, lists, programming languages"
+    />
+    <meta name="author" content="Oyoo Jerry" />
+    <title>WEEK 2 ASSIGNMENT</title>
+  </head>
+  <body>
+    <h1>HTML5 elements has key features as sheded below</h1>
+    <p>
+      Allow me dive into HTML5 elements including lists, tables, media, and a
+      complete form.
+    </p>
+
+    <h2>Popular Programming Languages</h2>
+    <ul>
+      <li>Python</li>
+      <li>JavaScript</li>
+      <li>Java</li>
+      <li>C++</li>
+      <li>Go</li>
+    </ul>
+
+    <h2>Language Comparison Table</h2>
+    <table border="2" cellpadding="10" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Language</th>
+          <th>Type</th>
+          <th>Popular Use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Python</td>
+          <td>Interpreted</td>
+          <td>Data Science, Web Development</td>
+        </tr>
+        <tr>
+          <td>Java</td>
+          <td>Compiled</td>
+          <td>Enterprise Apps</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Interpreted</td>
+          <td>Web Front-End</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Media Gallary</h2>
+    <figure>
+      <img src="https://via.placeholder.com/300x150" alt="My picture Image" />
+      <figcaption>My picture</figcaption>
+    </figure>
+
+    <audio controls>
+      <source src="sample.mp3" type="audio/mpeg" />
+      Execute with VLC.
+    </audio>
+
+    <video width="320" height="240" controls>
+      <source src="sample.mp4" type="video/mp4" />
+      Execute with VLC.
+    </video>
+
+    <h2>Registration Form</h2>
+    <form action="#" method="POST">
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fullname">Full Name:</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="e.g., Oyoo Jerry"
+          required
+          minlength="3"
+        />
+
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+        />
+
+        <label for="phone">Phone Number:</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          pattern="[0-9]{10}"
+          placeholder="0712345678"
+          required
+        />
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Details</legend>
+        <label for="username">Username:</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          required
+          pattern="^[a-zA-Z0-9]{5,}$"
+          title="At least 5 alphanumeric characters"
+        />
+
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          minlength="9"
+        />
+
+        <label for="confirm">Confirm Password:</label>
+        <input
+          type="password"
+          id="confirm"
+          name="confirm"
+          required
+          minlength="9"
+        />
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+        <label for="language">Best Programming Language:</label>
+        <select id="language" name="language" required>
+          <option value="">--Select one--</option>
+          <option value="python">Python</option>
+          <option value="javascript">JavaScript</option>
+          <option value="java">Java</option>
+        </select>
+
+        <label>
+          <input type="checkbox" name="subscribe" checked />
+          Subscribe to newsletter
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Other Information</legend>
+        <label for="bio">Short Bio:</label>
+        <textarea
+          id="info"
+          name="info"
+          rows="4"
+          cols="40"
+          placeholder="Describe yourself..."
+        ></textarea>
+
+        <label for="refcode">Referral Code (Read Only):</label>
+        <input
+          type="text"
+          id="refcode"
+          name="refcode"
+          value="OYOO12345"
+          readonly
+        />
+      </fieldset>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <p>&copy; oyoojerry@gmail.com - Speed and Accuracy</p>
+  </body>
+</html>
